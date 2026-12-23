@@ -54,10 +54,10 @@ function db(): PDO
     }
 
     $host = 'db.starshipcloud.my.id';
-    $port = '32190';
-    $dbName = 'db_34f0acab';
-    $username = 'usr_34f0acab';
-    $password = 'KoD6yc5Jq3V7nKORzJ2dP04b';
+
+    $dbName = 'db_f42d38a1';
+    $username = 'usr_f42d38a1';
+    $password = 'AO5ynKkeMLOEgVtV30bA9IMI';
     $charset = 'utf8mb4';
 
     $dsn = "mysql:host=$host;port=$port;dbname=$dbName;charset=$charset";

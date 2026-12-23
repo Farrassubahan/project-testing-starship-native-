@@ -53,7 +53,7 @@ function db(): PDO
         return $pdo;
     }
 
-    $host = 'db.starshipcloud.my.id';
+    $host = 'db.starshipcloud.my.id:32190';
 
     $dbName = 'db_f42d38a1';
     $username = 'usr_f42d38a1';
